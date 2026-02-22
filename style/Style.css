@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Dongle:wght@300&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-family:Arial, Helvetica, sans-serif
+}
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-track {
+    background: #c1c1c1;
+}
+::-webkit-scrollbar-thumb {
+    background: var(--cor);
+    border-radius: 30px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+:root{
+    --hs_cor: #529D5E;
+    --p_cor: #529D5E;
+    --cor: black;
+    --background: white;
+    --sombra: #00000040;
+}
+body{
+    background-color: var(--background);
+}
+h1{
+    color: var(--hs_cor);
+}
+p{
+    color: var(--p_cor);
+}
+#carinha{
+    color: var(--cor);
+}
+header{
+    box-shadow: 0px 6px 7px 0px var(--sombra);
+    display: flex;
+    padding: 13px 0px;
+    background-color: var(--background);
+}
+header img{
+    width: 30px;
+}
+#theme{
+    background-color: rgba(82, 157, 95, 0);
+    transition: 1s;
+}
+#log{
+    background-color: #ffffff00;
+    border: 2px solid #529D5E;
+    border-radius: 30px;
+    padding: 2px 50px;
+    font-weight: 400;
+    color: var(--cor);
+    transition: 0.2s;
+}
+#log:hover{
+    border-radius: 10px;
+    padding: 5px 57px;
+    transition: 0.2s;
+    background-color: #529D5E;
+}
+#end{
+    margin-top: 30px;
+    height: 300px;
+    box-shadow: 0px -10px 10px var(--sombra);
+
+}
